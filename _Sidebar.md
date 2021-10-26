@@ -1,0 +1,1 @@
+Better vanilla is a Res pack for Minecraft that intends to optimize, improve quality of live, and fix the game in various ways. Optifine is required for the intended experience.
