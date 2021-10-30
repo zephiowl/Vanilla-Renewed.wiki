@@ -1,1 +1,1 @@
-Thank you for taking your time to look at better vanilla
+Thank you for taking your time to look at Vanilla Renewed
